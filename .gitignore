@@ -1,0 +1,42 @@
+# ===================== IDEA 相关配置 =====================
+# IDEA 项目配置文件，每个开发者本地都不一样，不要提交
+.idea/
+*.iml
+*.iws
+*.ipr
+.ai/
+.vscode/
+
+# ===================== Maven 编译产物 =====================
+# Maven 编译/测试生成的所有文件，本地运行会自动生成，不用提交
+target/
+*.class
+target/maven-status/
+target/test-classes/
+
+# ===================== 测试报告文件 =====================
+# Cucumber、Surefire、TestNG 生成的报告文件，每次运行都会重新生成
+target/cucumber-reports/
+target/surefire-reports/
+target/junitreports/
+
+# ===================== 日志与临时文件 =====================
+*.log
+*.dumpstream
+*.tmp
+*.swp
+*.swo
+*.bak
+
+# ===================== 敏感信息文件 =====================
+# 包含密钥、token、账号密码的文件，绝对不能提交
+token.txt
+*.properties
+*.env
+secrets/
+credentials/
+
+# ===================== 系统生成文件 =====================
+# Windows/Mac 系统自动生成的文件，不用提交
+.DS_Store
+Thumbs.db
